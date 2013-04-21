@@ -1,3 +1,3 @@
 Pages:
 
- * [Ideas](Ideas)
+ * [[Ideas]]
