@@ -1,1 +1,3 @@
-Welcome to the wall wiki!
+Pages:
+
+ * [Ideas](Ideas)
