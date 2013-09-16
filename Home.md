@@ -1,5 +1,6 @@
 Pages:
 
+ * [[Content]]
  * [[Ideas]]
 
 Community:
