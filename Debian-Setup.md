@@ -4,6 +4,10 @@ Set up Wall on Debian:
     apt-get install git
     apt-get install python-tornado redis-server python-redis
     
+    # create a user
+    adduser wall
+    su wall
+    
     # get Wall
     git clone https://github.com/NoyaInRain/wall.git
     cd wall
@@ -14,3 +18,13 @@ Set up Wall on Debian:
 
     # run Wall
     python wall.py wall.cfg
+    
+    cd
+    # download https://gist.github.com/NoyaInRain/6673941
+    # adjust .xsession to your needs
+
+Note for *LightDM*: to enable custom X sessions, create a file `/usr/share/xsessions/custom.desktop`:
+
+    [Desktop Entry]
+    Name=Custom X Session
+    Exec=/bin/sh $HOME/.xsession
