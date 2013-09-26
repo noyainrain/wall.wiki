@@ -20,11 +20,12 @@ Set up Wall on Debian:
     python wall.py wall.cfg
     
     cd
-    # download https://gist.github.com/NoyaInRain/6673941
+    # download .xsession from https://gist.github.com/NoyaInRain/6673941
+    chmod +x .xsession
     # adjust .xsession to your needs
 
 Note for *LightDM*: to enable custom X sessions, create a file `/usr/share/xsessions/custom.desktop`:
 
     [Desktop Entry]
     Name=Custom X Session
-    Exec=/bin/sh $HOME/.xsession
+    Exec=/bin/sh -c $HOME/.xsession
