@@ -4,6 +4,9 @@ Video
 -----
 
  * [Tagesschau 20 Uhr](http://www.tagesschau.de/sendung/tagesschau/index.html) [de]
+ * [Das Erste Livestream](http://live.daserste.de/) [de]
+ * [ZDF Livestream](http://www.zdf.de/ZDFmediathek/beitrag/live/1822600/Das-ZDF-im-Livestream) [de]
+ * [ARTE Livestream](http://www.arte.tv/guide/de/live) [de]
 
 Audio
 -----
