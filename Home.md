@@ -1,6 +1,7 @@
 Pages:
 
  * [[Content]]
+ * [[Debian Setup]]
  * [[Ideas]]
 
 Community:
