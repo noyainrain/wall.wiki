@@ -1,4 +1,6 @@
-Set up Wall on Debian:
+## Setting up Wall
+
+To set up Wall on a box running Debian (or a Debian-like system), do the following:
 
     # install tools and dependencies
     apt-get install git
@@ -16,16 +18,19 @@ Set up Wall on Debian:
     cp wall/res/default.cfg wall.cfg
     # adjust wall.cfg to your needs
 
-    # run Wall
-    python wall.py wall.cfg
-    
     cd
     # download .xsession from https://gist.github.com/NoyaInRain/6673941
-    chmod +x .xsession
     # adjust .xsession to your needs
 
-Note for *LightDM*: to enable custom X sessions, create a file `/usr/share/xsessions/custom.desktop`:
+Wall and the browser of your choice should now start when you graphically log in as user `wall`.
+
+Note for LightDM: to enable custom X sessions, create a file `/usr/share/xsessions/custom.desktop`:
 
     [Desktop Entry]
     Name=Custom X Session
     Exec=/bin/sh -c $HOME/.xsession
+
+## Configuring Firefox
+
+ * enter full screen mode via *View -> Full Screen*
+ * allow popups from `localhost` via *Edit -> Preferences -> Content -> Block pop-up windows -> Exceptions*
