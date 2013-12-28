@@ -34,3 +34,4 @@ Note for LightDM: to enable custom X sessions, create a file `/usr/share/xsessio
 
  * enter full screen mode via *View -> Full Screen*
  * allow popups from `localhost` via *Edit -> Preferences -> Content -> Block pop-up windows -> Exceptions*
+ * set `dom.max_script_run_time` to `0` (disables the unresponsive script warning)
