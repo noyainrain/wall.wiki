@@ -17,10 +17,18 @@ To set up Wall on a box running Debian (or a Debian-like system), do the followi
     # create a configuration file
     cp wall/res/default.cfg wall.cfg
     # adjust wall.cfg to your needs
-
+    
+    # start Wall and display on graphical log in
     cd
     # download .xsession from https://gist.github.com/NoyaInRain/6673941
+    chmod +x .xsession
     # adjust .xsession to your needs
+    
+    # make Wall available on standard HTTP port 80
+    cd /etc/network/if-up.d
+    # download forwardhttp from https://gist.github.com/NoyaInRain/8257604
+    chmod +x forwardhttp
+    ./forwardhttp
 
 Wall and the browser of your choice should now start when you graphically log in as user `wall`.
 
