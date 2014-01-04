@@ -30,7 +30,7 @@ To set up Wall on a box running Debian (or a Debian-like system), do the followi
     chmod +x forwardhttp
     ./forwardhttp
 
-Wall and the browser of your choice should now start when you graphically log in as user `wall`.
+Wall and the display should now start when you graphically log in as user `wall`.
 
 Note for LightDM: to enable custom X sessions, create a file `/usr/share/xsessions/custom.desktop`:
 
