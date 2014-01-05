@@ -40,6 +40,5 @@ Note for LightDM: to enable custom X sessions, create a file `/usr/share/xsessio
 
 ## Configuring Firefox
 
- * enter full screen mode via *View -> Full Screen*
- * allow popups from `localhost` via *Edit -> Preferences -> Content -> Block pop-up windows -> Exceptions*
- * set `dom.max_script_run_time` to `0` (disables the unresponsive script warning)
+ * set `dom.max_script_run_time` to `0` (disables unresponsive script warnings)
+ * set `datareporting.policy.dataSubmissionPolicyResponseTime` to `1` (disables the data submission policy notification)
