@@ -2,6 +2,7 @@ Pages:
 
  * [[Content]]
  * [[Debian Setup]]
+ * [[Wishlist]]
  * [[Ideas]]
 
 Community:
