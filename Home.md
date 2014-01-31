@@ -1,7 +1,7 @@
 Pages:
 
  * [[Content]]
- * [[Debian Setup]]
+ * [[Display Setup on Debian]]
  * [[Wishlist]]
  * [[Ideas]]
 
