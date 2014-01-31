@@ -3,8 +3,8 @@
 To set up Wall on a box running Debian (or a Debian-like system), do the following:
 
     # install tools and dependencies
-    apt-get install git
-    apt-get install python-tornado redis-server python-redis xdotool
+    apt-get install git xdotool
+    apt-get install python-tornado redis-server python-redis
     
     # create a user
     adduser wall
