@@ -15,5 +15,6 @@ Branches
 --------
 
  * `master`: current version of Wall
+ * `text-post`: TextPost demo
  * `block-device`: experimental message blocking for specified devices / IPs (originated at the 30c3)
- * _and various feature branches..._
+ * _and various feature branches in development..._
