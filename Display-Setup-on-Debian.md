@@ -41,7 +41,8 @@ Note for LightDM: to enable custom X sessions, create a file `/usr/share/xsessio
 ## Configuring Firefox
 
  * set `dom.max_script_run_time` to `0` (disables unresponsive script warnings)
- * set `datareporting.policy.dataSubmissionPolicyResponseTime` to `1` (disables the data submission policy notification)
+ * set `privacy.popups.showBrowserMessage` to `false` (disables popup blocker notifications)
+ * set `datareporting.policy.dataSubmissionPolicyResponseTime` to `1` (disables data submission policy notifications)
 
 ## Saving Power
 
