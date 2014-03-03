@@ -1,6 +1,7 @@
 Pages
 -----
 
+ * [[Server Setup on Debian]]
  * [[Display Setup on Debian]]
  * [[Content]]
  * [[Wishlist]]
