@@ -6,6 +6,7 @@ Pages
  * [[Content]]
  * [[Wishlist]]
  * [[Ideas]]
+ * [[Screen Sharing]]
 
 Community
 ---------
