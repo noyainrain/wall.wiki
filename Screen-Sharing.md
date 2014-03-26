@@ -6,3 +6,5 @@
         samplerate=44100}:http{dst=:8060/screen.ogg}"
     cvlc screen:// --screen-fps=12 --screen-width=1920 --live-caching=300 \
         --sout="$SOUT"
+
+    #https://wiki.videolan.org/Documentation:Streaming_HowTo/Advanced_Streaming_Using_the_Command_Line/
