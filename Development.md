@@ -1,5 +1,5 @@
 Convert Font Awesome Glyphs to SVG Images
-=========================================
+-----------------------------------------
 
  * Download and install *FontAwesome.otf* from http://fontawesome.io/
  * With Inkscape, create a new document with a size of 16x16px and a grid with spacing of 1x1px
