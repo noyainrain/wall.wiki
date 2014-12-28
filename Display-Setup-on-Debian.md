@@ -10,14 +10,6 @@ To set up Wall on a box running Debian (or a Debian-like system), do the followi
     adduser wall
     su wall
     
-    # get Wall
-    git clone https://github.com/NoyaInRain/wall.git
-    cd wall
-
-    # create a configuration file
-    cp wall/res/default.cfg wall.cfg
-    #adjust wall.cfg to your needs
-    
     # start Wall and display on graphical log in
     cd
     #download .xsession from https://gist.github.com/NoyaInRain/6673941
