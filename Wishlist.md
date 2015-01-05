@@ -8,3 +8,4 @@ This page contains a list of features on which nobody from the Wall community cu
    * http://caniuse.com/#feat=offline-apps
  * Plugins should be able to trigger popup / on-screen notifications on display -- @krmnn
  * Favorite posts: it should be possible to mark posts as favorites (star posts). A favorite post should be quickly accessible via button in the post menu. -- @NoyaInRain
+ * Volume: integrate volume control into remote UI. To control the volume on the display-side, the individual volume of `video` and `audio` elements can be set. Further research is necessary on how to control the volume for URL posts (i.e. of multimedia elements embedded inside `iframe`s). -- @NoyaInRain
