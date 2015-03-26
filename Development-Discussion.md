@@ -1,3 +1,7 @@
+## Refactor Collection
+
+If we move database interaction (DRY) and authorization to `Collection`, it depends on more attributes of `Thing` (`id`, `allow_modification_by_others`). Either it stays a Mix-In and the host (`Wall` and `CollectionThing`) has to provide those or it just extends `Thing`. Thus `Wall` would become `Object > Thing > Collection > Wall`.
+
 ## Things and Web Resources
 
 Type | Handler | Create Args | Title | Stream
