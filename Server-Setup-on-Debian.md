@@ -2,7 +2,7 @@ To set up the Wall server on a box running Debian (or a Debian-like system), do 
 
 ```sh
 # install dependencies
-sudo apt-get install python-tornado redis-server python-redis git
+sudo apt-get install python-tornado redis-server python-redis git curl
 
 # create a user
 sudo adduser --system --group wall
@@ -11,7 +11,8 @@ sudo adduser --system --group wall
 sudo -u wall git clone https://github.com/NoyaInRain/wall.git /home/wall
 
 # install the server as a service
-sudo curl https://gist.githubusercontent.com/NoyaInRain/d989dad9184f1f760ff5/raw/wall.sh > /etc/init.d/wall
+sudo curl -o /etc/init.d/wall https://gist.githubusercontent.com/NoyaInRain/d989dad9184f1f760ff5/raw/wall.sh
+sudo chmod +x /etc/init.d/wall
 sudo update-rc.d wall defaults
 
 # start the server
