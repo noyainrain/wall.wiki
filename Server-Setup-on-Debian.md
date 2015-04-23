@@ -11,7 +11,7 @@ sudo adduser --system --group wall
 sudo -u wall git clone https://github.com/NoyaInRain/wall.git /home/wall
 
 # install the server as a service
-sudo curl https://gist.githubusercontent.com/NoyaInRain/d989dad9184f1f760ff5/raw > /etc/init.d/wall
+sudo curl https://gist.githubusercontent.com/NoyaInRain/d989dad9184f1f760ff5/raw/wall.sh > /etc/init.d/wall
 sudo update-rc.d wall defaults
 
 # start the server
