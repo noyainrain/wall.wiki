@@ -1,3 +1,7 @@
+## Routing
+
+We could use the browser history and routing more like a traditional webapp. Screens would be possible endpoints at the moment: `#, #posts/<id>, #post-note, #post-history, #post-url:url=<url>, #post-photo, #connect, #login`.
+
 ## Disconnection Handling
 
 When the connection is interrupted, messages delivered to the client might be lost and the client might be in an invalid state after reconnecting. Possible solutions:
