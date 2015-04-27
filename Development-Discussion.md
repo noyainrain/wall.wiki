@@ -1,6 +1,19 @@
+## Disconnection Handling
+
+When the connection is interrupted, messages delivered to the client might be lost and the client might be in an invalid state after reconnecting. Possible solutions:
+
+ * Emit a `disconnected` event, that must be properly handled by all `Element`s (e.g. `Screen`s). Elaborate solution.
+ * Restart the app. Quickfix. The current user action might be canceled (e.g. loosing some just entered text).
+
+In addition, we could delay the `disconnected` event (on both server and client) and buffer messages on the server for a small amount of time. If the client reconnects in this time window, just send the buffered messages. This would however be some sort of duplication, because TCP is already responsible for packet delivery...
+
+## Handling of Modified User Role
+
+After the active user's role changes, the client might be in an invalid state (e.g. the user sees / does not see actions that he/she is allowed / denied to). Analogously to [above](#disconnection-handling), the solution would be to emit an event that must be handled by `Element`s or to restart the app.
+
 ## Refactor Collection
 
-If we move database interaction (DRY) and authorization to `Collection`, it depends on more attributes of `Thing` (`id`, `allow_modification_by_others`). Either it stays a Mix-In and the host (`Wall` and `CollectionThing`) has to provide those or it just extends `Thing`. Thus `Wall` would become `Object > Thing > Collection > Wall`.
+If we move database interaction (DRY) and authorization to `Collection`, it depends on more attributes of `Thing` (`id`, `allow_modification_by_others`). Either it stays a Mix-In and the host (`Wall` and `CollectionThing`) has to provide those or it just extends `Thing`. Thus `Wall` would become `Object > Thing > Collection > Wall`. Or `Wall` could get an attribute `content` that is a `Thing > Collection`.
 
 ## Things and Web Resources
 
