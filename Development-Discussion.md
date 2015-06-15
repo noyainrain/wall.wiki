@@ -1,3 +1,38 @@
+## assertEvent
+
+Analogous to `assertRaises`, implement an assertion for events that can be used
+as context manager:
+
+```python
+with self.assertEvent(cat, 'meow'):
+    cat.meow()
+```
+
+## Event Names
+
+Like in JavaScript, an event should be called just as the method that dispatches
+it. Handlers should be called like the event with an `on` prefix.  In SJMP
+however, this conflicts with call response messages. Events could be integrated
+into the SJMP protocol, for example with an `event` prefix or suffix.  This
+would also have the advantage that events could automatically be converted to
+JavaScript `Event`s on the client side.
+
+## PostElement iframe
+
+At the moment, `PostElement` contains an `iframe` which in turn contains the
+post content. Thereby the subclass API gets less intuitive (content must be
+queried via special `content` property; extra `contentAttachedCallback()`). We
+could move the `iframe` out of `PostElement`, for example to `PostSpace`.
+
+## Custom Element Best Practice
+
+* `createdCallback()`: build UI, e.g. load template, register event handlers for
+  child elements
+* `attachedCallback()`: activate, e.g. do network stuff, register global event
+  handlers / intervals
+* `detachedCallback()`: deactivate, e.g. unregister global event handlers /
+  intervals
+
 ## Routing
 
 We could use the browser history and routing more like a traditional webapp. Screens would be possible endpoints at the moment: `#, #posts/<id>, #post-note, #post-history, #post-url:url=<url>, #post-photo, #connect, #login`.
