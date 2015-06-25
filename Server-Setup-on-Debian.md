@@ -23,7 +23,7 @@ sudo service walld start
 
 To configure Wall to your needs, the following configuration files are at your hand:
 
- * server: `/home/wall/wall.cfg`
- * display: `/home/wall/wall/res/static/display/config.json`
- * remote: `/home/wall/wall/res/static/remote/config.json`
+ * server: `/home/wall/wall/wall.cfg`
+ * display: `/home/wall/wall/wall/res/static/display/config.json`
+ * remote: `/home/wall/wall/wall/res/static/remote/config.json`
  * server service: `/etc/init.d/walld`
